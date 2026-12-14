@@ -1,9 +1,9 @@
 ---
 layout: single
-ref: cat-guide
-title: "Guide"
-permalink: /blog/guide/
-categoria: "Guide"
+ref: cat-modelli
+title: "Modelli"
+permalink: /blog/modelli/
+categoria: "Modelli"
 author_profile: false
 classes: wide
 ---

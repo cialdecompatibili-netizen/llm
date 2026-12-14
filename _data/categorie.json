@@ -1,14 +1,18 @@
 [
   {
     "nome": "blog",
-    "descrizione": "Novita', approfondimenti e dietro le quinte"
+    "descrizione": "Novita' e approfondimenti su LLM e IA"
   },
   {
-    "nome": "Guide",
-    "descrizione": "Istruzioni passo passo, spiegate semplici."
+    "nome": "Modelli",
+    "descrizione": "Nuovi modelli, benchmark, prezzi e dati di mercato."
   },
   {
-    "nome": "Novità",
-    "descrizione": "Aggiornamenti e notizie dal sito."
+    "nome": "Open source",
+    "descrizione": "Modelli open-weight, strumenti locali e normative."
+  },
+  {
+    "nome": "Agenti e skill",
+    "descrizione": "Agenti di coding, skill e flussi di lavoro automatici."
   }
 ]

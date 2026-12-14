@@ -1,9 +1,9 @@
 ---
 layout: single
-ref: cat-novita
-title: "News"
-permalink: /en/blog/news/
-categoria: "News"
+ref: cat-modelli
+title: "Models"
+permalink: /en/blog/models/
+categoria: "Models"
 author_profile: false
 classes: wide
 lang: en

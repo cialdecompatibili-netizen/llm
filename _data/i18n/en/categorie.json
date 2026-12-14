@@ -1,14 +1,18 @@
 [
   {
     "nome": "blog",
-    "descrizione": "News, insights and behind the scenes"
+    "descrizione": "News and insights on LLMs and AI"
   },
   {
-    "nome": "Guides",
-    "descrizione": "Step-by-step instructions, explained simply."
+    "nome": "Models",
+    "descrizione": "New models, benchmarks, pricing and market data."
   },
   {
-    "nome": "News",
-    "descrizione": "Updates and news from the site."
+    "nome": "Open source",
+    "descrizione": "Open-weight models, local tools and regulation."
+  },
+  {
+    "nome": "Agents and skills",
+    "descrizione": "Coding agents, skills and automated workflows."
   }
 ]

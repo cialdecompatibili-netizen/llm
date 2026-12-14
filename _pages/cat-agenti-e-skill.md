@@ -1,9 +1,9 @@
 ---
 layout: single
-ref: cat-novita
-title: "Novità"
-permalink: /blog/novita/
-categoria: "Novità"
+ref: cat-agenti-e-skill
+title: "Agenti e skill"
+permalink: /blog/agenti-e-skill/
+categoria: "Agenti e skill"
 author_profile: false
 classes: wide
 ---
